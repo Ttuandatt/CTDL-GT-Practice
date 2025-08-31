@@ -12,7 +12,7 @@ public class SelectionSort {
                     minIndex = j;
                 }
             }
-            if(minIndex != i){
+            if(a[i]>a[minIndex]){
                 int temp = a[i];
                 a[i] = a[minIndex];
                 a[minIndex] = temp;
@@ -27,7 +27,7 @@ public class SelectionSort {
 
         int[] a = new int[n];
         for(int i = 0; i < n; i++) {
-            System.out.println("Enter element " + (i + 1) + ":");
+            System.out.print("Enter element " + (i + 1) + ":");
             a[i] = Integer.parseInt(sc.nextLine());
         }
 
