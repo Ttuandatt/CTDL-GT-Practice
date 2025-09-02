@@ -12,7 +12,7 @@ public class SelectionSort {
                     minIndex = j;
                 }
             }
-            if(a[i]>a[minIndex]){
+            if(minIndex!=i){
                 int temp = a[i];
                 a[i] = a[minIndex];
                 a[minIndex] = temp;
