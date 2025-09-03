@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/CTDL-GT-Practice.iml" filepath="$PROJECT_DIR$/.idea/CTDL-GT-Practice.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Java Collections Framework/Java Collections Framework.iml" filepath="$PROJECT_DIR$/Java Collections Framework/Java Collections Framework.iml" />
       <module fileurl="file://$PROJECT_DIR$/Sorting Algorithm/Sorting Algorithm.iml" filepath="$PROJECT_DIR$/Sorting Algorithm/Sorting Algorithm.iml" />
     </modules>
   </component>
